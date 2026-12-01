@@ -1,0 +1,250 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "project_name": "Agendamento E. M. Maria de Lourdes Pinheiro",
+  "description": "Sistema moderno, seguro e institucional de agendamento de recursos pedagógicos e tecnológicos (Laboratório de Informática, Tablets Educacionais, Projetor) para a Escola Municipal Maria de Lourdes Pinheiro de Montes Claros/MG.",
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569",
+        "roles": {
+          "link": "#0284C7",
+          "error": "#DC2626",
+          "success": "#16A34A"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "link": "#0284C7",
+          "error": "#DC2626",
+          "success": "#16A34A"
+        }
+      },
+      {
+        "name": "panel_secondary",
+        "kind": "solid",
+        "bg": "#F1F5F9",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569"
+      },
+      {
+        "name": "brand_header",
+        "kind": "solid",
+        "bg": "#0C4A6E",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#BAE6FD",
+        "roles": {
+          "link": "#7DD3FC",
+          "error": "#FECACA",
+          "success": "#BBF7D0"
+        }
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#0F172A",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "link": "#38BDF8",
+          "error": "#F87171",
+          "success": "#4ADE80"
+        }
+      },
+      {
+        "name": "resource_card_lab",
+        "kind": "solid",
+        "bg": "#EFF6FF",
+        "on_bg": "#1E3A8A",
+        "on_bg_muted": "#3B82F6"
+      },
+      {
+        "name": "resource_card_tablets",
+        "kind": "solid",
+        "bg": "#F0FDF4",
+        "on_bg": "#14532D",
+        "on_bg_muted": "#16A34A"
+      },
+      {
+        "name": "resource_card_projector",
+        "kind": "solid",
+        "bg": "#FFFBEB",
+        "on_bg": "#78350F",
+        "on_bg_muted": "#D97706"
+      },
+      {
+        "name": "badge_available",
+        "kind": "solid",
+        "bg": "#DCFCE7",
+        "on_bg": "#166534",
+        "on_bg_muted": "#15803D"
+      },
+      {
+        "name": "badge_occupied",
+        "kind": "solid",
+        "bg": "#FEE2E2",
+        "on_bg": "#991B1B",
+        "on_bg_muted": "#B91C1C"
+      },
+      {
+        "name": "badge_locked",
+        "kind": "solid",
+        "bg": "#E2E8F0",
+        "on_bg": "#334155",
+        "on_bg_muted": "#64748B"
+      }
+    ],
+    "accent": "#0284C7",
+    "on_accent": "#FFFFFF",
+    "brand_deep": "#075985",
+    "border_subtle": "#E2E8F0",
+    "border_active": "#0284C7"
+  },
+  "typography": {
+    "font_family_heading": "Outfit Variable",
+    "font_family_body": "Plus Jakarta Sans Variable",
+    "font_family_mono": "Geist Mono Variable",
+    "import_statement": "@import '@fontsource-variable/outfit';\n@import '@fontsource-variable/plus-jakarta-sans';\n@import '@fontsource-variable/geist-mono';",
+    "scale_px": {
+      "display": 52,
+      "h1": 40,
+      "h2": 30,
+      "h3": 22,
+      "h4": 18,
+      "body": 16,
+      "caption": 14
+    },
+    "hierarchy_rules": "Headings must use font-heading (Outfit) font-bold or font-extrabold with tracking-tight. Body copy in font-sans (Plus Jakarta Sans) with leading-relaxed. Labels and small timestamps use text-xs or text-sm with tracking-wider and uppercase where appropriate."
+  },
+  "entry_surfaces": {
+    "/": "split hero & schedule cockpit — institutional banner + resource selector top, responsive multi-slot booking matrix and instant booking sidebar below",
+    "/admin": "dedicated technician portal — CPF + password card with security badge and institutional contact reference"
+  },
+  "media": {
+    "image_urls": {
+      "school_lab_hero": {
+        "url": "https://images.unsplash.com/photo-1719159381981-1327b22aff9b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwxfHxzY2hvb2wlMjBjb21wdXRlciUyMGxhYiUyMHRhYmxldHN8ZW58MHx8fHwxNzk1NzEyNzg4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Sala de informática moderna com computadores",
+        "usage": "Banner institucional da Escola e modal de visualização do recurso Laboratório"
+      },
+      "tablets_showcase": {
+        "url": "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwyfHxzY2hvb2wlMjBjb21wdXRlciUyMGxhYiUyMHRhYmxldHN8ZW58MHx8fHwxNzk1NzEyNzg4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Tablets educacionais digitais",
+        "usage": "Card de recurso para Tablets Educacionais"
+      },
+      "projector_classroom": {
+        "url": "https://images.unsplash.com/photo-1643199187247-b3b6009bf0bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwzfHxzY2hvb2wlMjBjb21wdXRlciUyMGxhYiUyMHRhYmxldHN8ZW58MHx8fHwxNzk1NzEyNzg4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Ambiente de exibição multimídia com tela de projeção",
+        "usage": "Card de recurso para Projetor Multimídia"
+      }
+    }
+  },
+  "grids_and_layouts": {
+    "container_max_width": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "resource_selector_grid": "grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6",
+    "booking_layout_split": "grid grid-cols-1 lg:grid-cols-12 gap-8 items-start",
+    "calendar_and_matrix_col": "lg:col-span-8 space-y-6",
+    "booking_form_sidebar_col": "lg:col-span-4 sticky top-6 space-y-6",
+    "slot_matrix_grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3"
+  },
+  "rules_and_business_logic": {
+    "school_identity": "Escola Municipal Maria de Lourdes Pinheiro - Montes Claros / MG",
+    "domain_restriction": "@edu.montesclaros.mg.gov.br",
+    "technicians": ["Heberte", "Guilherme"],
+    "resources": [
+      {
+        "id": "lab_informatica",
+        "name": "Laboratório de Informática",
+        "description": "Bancadas com computadores e internet para aulas práticas.",
+        "extra_field": "turma",
+        "extra_field_label": "Identificação da Turma (ex: 6º Ano A, 9º Ano B)"
+      },
+      {
+        "id": "tablets_educacionais",
+        "name": "Tablets Educacionais",
+        "description": "Kit de dispositivos móveis para atividades interativas.",
+        "extra_field": "quantidade",
+        "extra_field_label": "Quantidade de Tablets (ex: 15, 30)"
+      },
+      {
+        "id": "projetor",
+        "name": "Projetor Multimídia",
+        "description": "Projetor e caixa de som para exibição audiovisual.",
+        "extra_field": "turma",
+        "extra_field_label": "Identificação da Turma e Sala (ex: 7º Ano C - Sala 12)"
+      }
+    ],
+    "shifts_and_slots": {
+      "manha": {
+        "label": "Manhã",
+        "slots": [
+          {"id": "m1", "name": "1º Horário", "time": "07:00 - 07:50"},
+          {"id": "m2", "name": "2º Horário", "time": "07:50 - 08:40"},
+          {"id": "m3", "name": "3º Horário", "time": "08:40 - 09:30"},
+          {"id": "m4", "name": "4º Horário", "time": "09:50 - 10:40"},
+          {"id": "m5", "name": "5º Horário", "time": "10:40 - 11:30"}
+        ]
+      },
+      "tarde": {
+        "label": "Tarde",
+        "slots": [
+          {"id": "t1", "name": "1º Horário", "time": "13:00 - 13:50"},
+          {"id": "t2", "name": "2º Horário", "time": "13:50 - 14:40"},
+          {"id": "t3", "name": "3º Horário", "time": "14:40 - 15:30"},
+          {"id": "t4", "name": "4º Horário", "time": "15:50 - 16:40"},
+          {"id": "t5", "name": "5º Horário", "time": "16:40 - 17:30"}
+        ]
+      },
+      "noite": {
+        "label": "Noite",
+        "slots": [
+          {"id": "n0", "name": "Pré-horário", "time": "18:20 - 19:00"},
+          {"id": "n1", "name": "1º Horário", "time": "19:00 - 19:45"},
+          {"id": "n2", "name": "2º Horário", "time": "19:45 - 20:30"},
+          {"id": "n3", "name": "3º Horário", "time": "20:45 - 21:30"}
+        ]
+      }
+    },
+    "calendar_rules": [
+      "Apenas dias úteis (Segunda a Sexta-feira, excluindo finais de semana e feriados nacionais)",
+      "Até 60 dias úteis para frente",
+      "Antecedência mínima estrita de 24 horas. Se inferior a 24 horas exatas a partir do horário de início do slot, bloquear e exibir a mensagem obrigatória: 'o agendamento deve ser feito com ao menos 24h de antecedência'",
+      "Sem sobreposição: Cada opção de agendamento não poderá sobrepor outra em hipótese alguma (1 reserva por recurso/data/turno/slot). Além disso, o mesmo usuário não pode reservar dois recursos diferentes no mesmo horário."
+    ],
+    "security_and_auth": {
+      "public_booking": "Sem login tradicional. Para confirmar qualquer agendamento, o usuário deve informar seu e-mail @edu.montesclaros.mg.gov.br e sua senha de 4 números.",
+      "first_access_user": "Se o usuário ainda não tem senha de 4 números, clica em 'Primeiro Acesso / Criar Senha de 4 dígitos', informa Nome + E-mail @edu.montesclaros.mg.gov.br, recebe código de 6 dígitos no e-mail (simulado/gerado no backend com exibição do código na tela de testes para facilidade), valida e define a senha de 4 números.",
+      "user_cancellation": "Na aba 'Meus Agendamentos', o usuário busca pelo seu e-mail institucional e pode cancelar seus horários futuros digitando sua senha de 4 números.",
+      "admin_access": "Login com CPF (validado e formatado) e Senha individual (mínimo de 8 caracteres contendo letras e números). Técnicos cadastrados: Heberte e Guilherme. Primeiro acesso do técnico com criação de senha mediante código no e-mail institucional."
+    }
+  },
+  "motion": {
+    "transitions": "transition-all duration-200 ease-out",
+    "interactive_hover": "hover:scale-[1.01] hover:shadow-md transition-transform",
+    "modal_animation": "animate-in fade-in zoom-in-95 duration-150",
+    "card_selection": "ring-2 ring-sky-600 ring-offset-2 transition-all shadow-sm"
+  },
+  "accessibility": {
+    "wcag_compliance": "WCAG AA (APCA contrast target > 60)",
+    "aria_labels": "All slot buttons, modal triggers, and form fields must have descriptive aria-labels (e.g., '1º Horário Manhã, Laboratório de Informática, Disponível')",
+    "keyboard_navigation": "Tab navigation through shifts, calendar dates, and slot cells. Enter/Space to select."
+  },
+  "instructions_to_main_agent": [
+    "1. Siga fielmente a identidade visual e governamental de Montes Claros/MG: cabeçalho azul nobre (#0C4A6E), cartões limpos e nítidos, tipografia profissional (Outfit + Plus Jakarta Sans).",
+    "2. Implemente as 3 abas principais no topo para o usuário comum: [Fazer Agendamento], [Meus Agendamentos / Cancelar], [Primeiro Acesso / Criar Senha].",
+    "3. No topo direito da barra de navegação, adicione o botão elegante de acesso restrito: 'Área do Técnico (Heberte & Guilherme)'.",
+    "4. Ao selecionar recurso e data, mostre o seletor de turno (Manhã, Tarde, Noite) e a matriz de horários com crachás claros: 'Disponível' (verde), 'Ocupado' (vermelho com nome do professor), ou 'Bloqueado (< 24h)' (cinza com aviso).",
+    "5. Mensagem de erro obrigatória de 24h: 'o agendamento deve ser feito com ao menos 24h de antecedência'.",
+    "6. Adicione `data-testid` em todos os elementos de interação: inputs, botões, slots, abas, links, modais e mensagens de confirmação.",
+    "7. No painel do técnico (/admin ou aba do técnico): fornecer gestão completa de agendamentos (filtro por data, recurso, turno, professor, cancelamento com motivo) e gestão de usuários (listagem de professores cadastrados, redefinição de senha de 4 dígitos, exclusão de cadastro).",
+    "8. Para os códigos de verificação de e-mail (primeiro acesso de usuário e técnico), implemente o envio mockado/armazenado no banco com resposta visual de auxílio (Toast ou banner 'Código enviado: 123456') para testes fluídos e sem bloqueios."
+  ]
+}

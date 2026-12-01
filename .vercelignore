@@ -1,0 +1,14 @@
+.emergent
+tests
+memory
+backend/tests
+backend/pytest.ini
+.env
+.env.*
+**/.env
+**/.env.*
+frontend/node_modules
+frontend/dist
+.ruff_cache
+**/__pycache__
+*.zip
